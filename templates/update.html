@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head>
+    <title>Editar Alumno</title>
+</head>
+<body>
+    <h1>Editar Alumno</h1>
+    <form method="post">
+        Nombre: <input type="text" name="nombre" value="{{ alumno.nombre }}"><br><br>
+        Apellido: <input type="text" name="apellido" value="{{ alumno.apellido }}"><br><br>
+        Edad: <input type="number" name="edad" value="{{ alumno.edad }}"><br><br>
+        <input type="submit" value="Actualizar">
+    </form>
+    <br>
+    <a href="/">Volver al listado</a>
+</body>
+</html>
