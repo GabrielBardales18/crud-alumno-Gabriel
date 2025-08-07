@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Alumnos</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <h1>Alumnos</h1>
+
+    <form id="alumno-form">
+        <input type="hidden" id="alumno-id">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="apellido" placeholder="Apellido" required>
+        <input type="number" id="edad" placeholder="Edad" required>
+        <button type="submit">Guardar</button>
+    </form>
+
+    <h2>Listado</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Nombre</th><th>Apellido</th><th>Edad</th><th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="alumnos-body"></tbody>
+    </table>
+
+    <script src="/script.js"></script>
+</body>
+</html>
